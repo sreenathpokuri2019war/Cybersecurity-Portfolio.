@@ -1,0 +1,39 @@
+# Project 1 - Nmap Network Scanning
+
+## Objective
+To discover active hosts and perform basic network reconnaissance using Nmap in a Kali Linux virtual lab environment.
+
+## Tools Used
+- Kali Linux
+- Nmap
+- VirtualBox
+
+## Commands Used
+
+```bash
+ip a
+nmap -sn 192.168.131.0/24
+nmap 192.168.131.1
+nmap -A 192.168.131.2
+## Findings
+
+- Identified 4 active hosts in the virtual network.
+- Successfully performed host discovery using Nmap.
+- Conducted port scanning on target hosts.
+- Observed filtered and closed TCP ports.
+- Performed OS detection and traceroute analysis.
+
+## Outcome
+
+Successfully completed network discovery and reconnaissance activities in a Kali Linux virtual lab environment using Nmap.
+
+## Skills Demonstrated
+
+- Network Scanning
+- Host Discovery
+- Port Scanning
+- OS Detection
+- Traceroute Analysis
+- Kali Linux
+- Nmap
+- Basic Network Reconnaissance
